@@ -1,0 +1,29 @@
+host = "cache01.example.org"
+
+[services.api]
+host = "cache01.example.org"
+port = 6379
+
+[services.worker]
+host = "cache01.example.org"
+port = 6379
+
+[services.search]
+host = "cache01.example.org"
+port = 6379
+
+[services.mail]
+host = "cache01.example.org"
+port = 6379
+
+[services.billing]
+host = "cache01.example.org"
+port = 6379
+
+[services.analytics]
+host = "cache01.example.org"
+port = 6379
+
+[services.backup]
+host = "cache01.example.org"
+port = 6379
